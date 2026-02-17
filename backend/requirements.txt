@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+PyJWT
+python-dotenv
+psycopg2-binary
+bcrypt
+openai-agents
