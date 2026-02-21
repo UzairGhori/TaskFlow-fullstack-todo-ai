@@ -1,0 +1,16 @@
+TaskFlow has been deployed!
+
+Access your application:
+
+1. Backend API (FastAPI):
+   minikube service {{ include "todo-chatbot.fullname" . }}-backend --url
+
+2. Frontend (Next.js):
+   minikube service {{ include "todo-chatbot.fullname" . }}-frontend --url
+
+Or use NodePort directly:
+   Backend:  http://<minikube-ip>:{{ .Values.backend.service.nodePort }}
+   Frontend: http://<minikube-ip>:{{ .Values.frontend.service.nodePort }}
+
+Get Minikube IP:
+   minikube ip
